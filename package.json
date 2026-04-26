@@ -1,0 +1,21 @@
+{
+  "name": "sw-tester-e2e",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playwright + TypeScript E2E testing scaffold with a Claude Code-friendly workflow",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "probe": "tsx e2e/helpers/probe.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
